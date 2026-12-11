@@ -1,4 +1,7 @@
-title: Irry Weather
+lang:
+  - it
+  - en
+title: Irry The Weather
 status: coming_soon
 price:
   mode: on_request
@@ -6,6 +9,7 @@ order: 4
 cover: ./cover.webp
 gallery:
   - ./frontale.webp
+video: ''
 tagline: La stazione meteo locale che riceve la tua Ecowitt, calcola il fabbisogno d'acqua e lo porta in Home Assistant, senza cloud.
 highlights:
   - Meteo locale
@@ -37,30 +41,30 @@ features:
     title: Il meteo che conta
     lead: I dati della tua stazione, letti in casa e mostrati chiari.
     points:
-      - "**Temperatura, umidità, pioggia e vento** in tempo reale."
-      - "**Grafici su 24 ore o 7 giorni** e rosa dei venti."
-      - "**Avvisi di pioggia e vento** oltre le soglie che scegli."
-      - "**Ti dice se il sensore esterno tace**, invece di mostrare dati vecchi come buoni."
+      - '**Temperatura, umidità, pioggia e vento** in tempo reale.'
+      - '**Grafici su 24 ore o 7 giorni** e rosa dei venti.'
+      - '**Avvisi di pioggia e vento** oltre le soglie che scegli.'
+      - '**Ti dice se il sensore esterno tace**, invece di mostrare dati vecchi come buoni.'
   - icon: droplets
     title: Quanta acqua serve davvero
     lead: Il fabbisogno delle piante, calcolato ogni giorno.
     points:
-      - "**Evapotraspirazione FAO-56**, il metodo di riferimento, oppure Hargreaves con meno sensori."
+      - '**Evapotraspirazione FAO-56**, il metodo di riferimento, oppure Hargreaves con meno sensori.'
       - "**Pronta per l'irrigazione:** il dato arriva in Home Assistant per le tue automazioni."
   - icon: house-wifi
     title: Nata per Home Assistant
     lead: Compare da sola tra i dispositivi, con l'integrazione ufficiale ESPHome.
     points:
-      - "**Tutto è esposto**, nessuna entità nascosta."
-      - "**Comunicazione cifrata** in rete locale."
-      - "**Funziona anche senza Home Assistant**, con la sua pagina web."
+      - '**Tutto è esposto**, nessuna entità nascosta.'
+      - '**Comunicazione cifrata** in rete locale.'
+      - '**Funziona anche senza Home Assistant**, con la sua pagina web.'
   - icon: shield-check
     title: Sicura e sempre aggiornata
     lead: Sicurezza vera, aggiornamenti senza pensieri.
     points:
-      - "**Connessione HTTPS**, due ruoli (installatore e utente) e password robuste."
-      - "**Aggiornamenti firmati da Naturalia:** il firmware non firmato viene rifiutato."
-      - "**Backup cifrato** della configurazione."
+      - '**Connessione HTTPS**, due ruoli (installatore e utente) e password robuste.'
+      - '**Aggiornamenti firmati da Naturalia:** il firmware non firmato viene rifiutato.'
+      - '**Backup cifrato** della configurazione.'
 en:
   tagline: The local weather station that receives your Ecowitt, works out how much water your plants need and brings it into Home Assistant, with no cloud.
   highlights:
@@ -93,27 +97,27 @@ en:
       title: The weather that matters
       lead: Your station's data, read at home and shown clearly.
       points:
-        - "**Temperature, humidity, rain and wind** in real time."
-        - "**24-hour or 7-day charts** and a wind rose."
-        - "**Rain and wind alerts** past the thresholds you choose."
-        - "**It tells you when the outdoor sensor goes silent**, instead of passing old data off as good."
+        - '**Temperature, humidity, rain and wind** in real time.'
+        - '**24-hour or 7-day charts** and a wind rose.'
+        - '**Rain and wind alerts** past the thresholds you choose.'
+        - '**It tells you when the outdoor sensor goes silent**, instead of passing old data off as good.'
     - icon: droplets
       title: How much water is really needed
       lead: Your plants' needs, worked out every day.
       points:
-        - "**FAO-56 evapotranspiration**, the reference method, or Hargreaves with fewer sensors."
-        - "**Ready for irrigation:** the value reaches Home Assistant for your automations."
+        - '**FAO-56 evapotranspiration**, the reference method, or Hargreaves with fewer sensors.'
+        - '**Ready for irrigation:** the value reaches Home Assistant for your automations.'
     - icon: house-wifi
       title: Built for Home Assistant
       lead: It shows up among your devices by itself, through the official ESPHome integration.
       points:
-        - "**Everything is exposed**, no hidden entities."
-        - "**Encrypted communication** on your local network."
-        - "**Works without Home Assistant too**, with its own web page."
+        - '**Everything is exposed**, no hidden entities.'
+        - '**Encrypted communication** on your local network.'
+        - '**Works without Home Assistant too**, with its own web page.'
     - icon: shield-check
       title: Secure and always up to date
       lead: Real security, worry-free updates.
       points:
-        - "**HTTPS connection**, two roles (installer and user) and strong passwords."
-        - "**Updates signed by Naturalia:** unsigned firmware is rejected."
-        - "**Encrypted configuration backup.**"
+        - '**HTTPS connection**, two roles (installer and user) and strong passwords.'
+        - '**Updates signed by Naturalia:** unsigned firmware is rejected.'
+        - '**Encrypted configuration backup.**'
