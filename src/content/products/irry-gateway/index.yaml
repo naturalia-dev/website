@@ -33,9 +33,8 @@ description: |-
   - Pagina web con HTTPS, ruoli installatore e utente in sola lettura
   - Aggiornamenti firmati, notturni, con ritorno automatico
   - Backup cifrato della configurazione
-  - Autonomo: non richiede Home Assistant
 
-  *Prodotto in sviluppo: caratteristiche e disponibilità sono provvisorie.*
+  _Prodotto in sviluppo: caratteristiche e disponibilità sono provvisorie._
 features:
   - icon: house-wifi
     title: Accesso da ovunque
@@ -90,9 +89,8 @@ en:
     - HTTPS web page, installer and read-only user roles
     - Signed nightly updates with automatic rollback
     - Encrypted configuration backup
-    - Standalone: no Home Assistant needed
 
-    *Product in development: features and availability are provisional.*
+    _Product in development: features and availability are provisional._
   features:
     - icon: house-wifi
       title: Access from anywhere
