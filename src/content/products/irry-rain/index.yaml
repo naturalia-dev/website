@@ -1,17 +1,21 @@
-title: Irry Rain
+lang:
+  - it
+  - en
+title: Irry The Rain
 status: coming_soon
 price:
   mode: on_request
 order: 3
 cover: ./cover.webp
 gallery: []
-tagline: "Sensore Wi-Fi della quantità di pioggia."
+video: ''
+tagline: Sensore Wi-Fi della quantità di pioggia.
 highlights:
-  - "Wi-Fi"
-  - "Misura la pioggia"
-  - "Home Assistant"
-  - "Famiglia Irry"
-description: |
+  - Wi-Fi
+  - Misura la pioggia
+  - Home Assistant
+  - Famiglia Irry
+description: |-
   Irry Rain è il **sensore Wi-Fi della quantità di pioggia** della famiglia Irry: misura la pioggia caduta perché l'irrigazione si regoli di conseguenza.
 
   ## In sintesi
@@ -21,14 +25,15 @@ description: |
   - Integrazione con la domotica, in particolare con Home Assistant
 
   *Prodotto in sviluppo: caratteristiche e disponibilità sono provvisorie.*
+features: []
 en:
-  tagline: "Wi-Fi rainfall sensor."
+  tagline: Wi-Fi rainfall sensor.
   highlights:
-    - "Wi-Fi"
-    - "Measures rainfall"
-    - "Home Assistant"
-    - "Irry family"
-  description: |
+    - Wi-Fi
+    - Measures rainfall
+    - Home Assistant
+    - Irry family
+  description: |-
     Irry Rain is the **Wi-Fi rainfall sensor** of the Irry family: it measures how much rain has fallen so irrigation can adjust accordingly.
 
     ## At a glance
@@ -38,3 +43,4 @@ en:
     - Home automation integration, especially with Home Assistant
 
     *Product in development: features and availability are provisional.*
+  features: []
