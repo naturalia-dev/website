@@ -4,7 +4,8 @@ price:
   mode: on_request
 order: 4
 cover: ./cover.webp
-gallery: []
+gallery:
+  - ./frontale.webp
 tagline: La stazione meteo locale che riceve la tua Ecowitt, calcola il fabbisogno d'acqua e lo porta in Home Assistant, senza cloud.
 highlights:
   - Meteo locale

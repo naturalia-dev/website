@@ -7,7 +7,8 @@ price:
   mode: on_request
 order: 2
 cover: ./cover.webp
-gallery: []
+gallery:
+  - ./dall-alto.webp
 video: ''
 tagline: La centralina d'irrigazione a 7 zone che guarda il meteo al posto tuo, si comanda dal telefono senza cloud e si integra con Home Assistant.
 highlights:

@@ -28,3 +28,6 @@ pnpm-debug.log*
 
 # guida di messa in linea, solo locale
 docs/SETUP.md
+
+# Foto originali dei fornitori (non pubblicare)
+foto-originali/
