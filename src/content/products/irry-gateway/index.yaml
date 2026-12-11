@@ -1,0 +1,120 @@
+title: Irry Gateway
+status: coming_soon
+price:
+  mode: on_request
+order: 5
+cover: ./cover.webp
+gallery: []
+tagline: Raggiungi da Internet i dispositivi di casa, Irry e non solo, senza aprire porte sul router.
+highlights:
+  - Accesso remoto
+  - Nessuna porta aperta
+  - Cavo e Wi-Fi
+  - Starlink
+description: |-
+  **Casa tua, da ovunque.** Irry Gateway rende raggiungibili da Internet le pagine web dei dispositivi della tua rete, come la centralina Irry The Seven o la pagina meteo di Irry Weather, attraverso un tunnel Cloudflare: nessuna porta aperta sul router, nessun indirizzo da esporre.
+
+  **Sempre connesso.** Usa il cavo e, se il cavo smette di funzionare, passa da solo al Wi-Fi, per poi tornare al cavo quando rientra. Con un'antenna Starlink ne mostra lo stato e la configurazione.
+
+  **Semplice da gestire.** Una pagina web chiara mostra tunnel, servizi raggiungibili, rete e percorso di uscita. L'installatore ha il controllo completo; un utente in sola lettura può aiutare l'assistenza senza vedere token o password.
+
+  **Si cura da solo.** Aggiornamenti firmati da Naturalia, installati di notte con ritorno automatico se qualcosa va storto; backup cifrato per rimettere in piedi un gateway nuovo in pochi minuti.
+
+  ## Dati tecnici
+
+  - Accesso da Internet solo tramite Cloudflare Tunnel, nessuna porta in ingresso
+  - Connessione via cavo con Wi-Fi di riserva automatico
+  - Rilevamento di Starlink: stato e configurazione dell'antenna
+  - Punto di accesso proprio per la prima configurazione e il ripristino
+  - Pagina web con HTTPS, ruoli installatore e utente in sola lettura
+  - Aggiornamenti firmati, notturni, con ritorno automatico
+  - Backup cifrato della configurazione
+  - Autonomo: non richiede Home Assistant
+
+  *Prodotto in sviluppo: caratteristiche e disponibilità sono provvisorie.*
+features:
+  - icon: house-wifi
+    title: Accesso da ovunque
+    lead: Le pagine dei tuoi dispositivi, raggiungibili da Internet in sicurezza.
+    points:
+      - "**Nessuna porta aperta** sul router: tutto passa dal tunnel Cloudflare."
+      - "**Vedi cosa è raggiungibile:** distingue il tunnel attivo dai servizi accesi."
+      - "**Per i prodotti Irry e non solo:** qualunque pagina web della tua rete."
+  - icon: cloud-off
+    title: Connessione che non molla
+    lead: Il cavo prima, il Wi-Fi quando serve.
+    points:
+      - "**Wi-Fi di riserva automatico** se il cavo smette di funzionare, ritorno al cavo da solo."
+      - "**Starlink riconosciuto:** stato e configurazione dell'antenna nella stessa pagina."
+      - "**Cambi di rete a prova di errore:** se la nuova rete non va, torna alla precedente."
+  - icon: shield-check
+    title: Sicuro per progetto
+    lead: Nessun accesso in ingresso, ruoli separati.
+    points:
+      - "**HTTPS anche in rete locale.**"
+      - "**Installatore e utente in sola lettura:** l'utente non vede mai token né password."
+      - "**Riavvio e spegnimento protetti da password.**"
+  - icon: refresh-cw
+    title: Sempre aggiornato
+    lead: Manutenzione senza pensieri.
+    points:
+      - "**Aggiornamenti firmati da Naturalia**, installati di notte."
+      - "**Ritorno automatico** alla versione precedente se qualcosa va storto."
+      - "**Backup cifrato:** un gateway nuovo riparte in pochi minuti."
+en:
+  tagline: Reach your home devices from the Internet, Irry and beyond, without opening ports on your router.
+  highlights:
+    - Remote access
+    - No open ports
+    - Cable and Wi-Fi
+    - Starlink
+  description: |-
+    **Your home, from anywhere.** Irry Gateway makes the web pages of the devices on your network reachable from the Internet, such as the Irry The Seven controller or the Irry Weather page, through a Cloudflare tunnel: no ports opened on the router, no address exposed.
+
+    **Always connected.** It uses the cable and, if the cable stops working, switches to Wi-Fi by itself, then goes back to the cable when it returns. With a Starlink dish it shows its status and settings.
+
+    **Easy to run.** A clear web page shows the tunnel, the reachable services, the network and the way out. The installer has full control; a read-only user can help support without seeing tokens or passwords.
+
+    **It looks after itself.** Updates signed by Naturalia, installed at night with an automatic rollback if anything goes wrong; an encrypted backup brings a new gateway up in minutes.
+
+    ## Specifications
+
+    - Internet access only through Cloudflare Tunnel, no inbound ports
+    - Cable connection with automatic Wi-Fi backup
+    - Starlink detection: dish status and settings
+    - Its own access point for first setup and recovery
+    - HTTPS web page, installer and read-only user roles
+    - Signed nightly updates with automatic rollback
+    - Encrypted configuration backup
+    - Standalone: no Home Assistant needed
+
+    *Product in development: features and availability are provisional.*
+  features:
+    - icon: house-wifi
+      title: Access from anywhere
+      lead: Your devices' pages, safely reachable from the Internet.
+      points:
+        - "**No open ports** on the router: everything goes through the Cloudflare tunnel."
+        - "**See what is reachable:** it tells an active tunnel from services that are up."
+        - "**For Irry products and beyond:** any web page on your network."
+    - icon: cloud-off
+      title: A connection that holds
+      lead: Cable first, Wi-Fi when needed.
+      points:
+        - "**Automatic Wi-Fi backup** if the cable stops working, back to the cable by itself."
+        - "**Starlink recognised:** dish status and settings on the same page."
+        - "**Error-proof network changes:** if the new network fails, it goes back to the previous one."
+    - icon: shield-check
+      title: Secure by design
+      lead: No inbound access, separate roles.
+      points:
+        - "**HTTPS on the local network too.**"
+        - "**Installer and read-only user:** the user never sees tokens or passwords."
+        - "**Restart and shutdown protected by password.**"
+    - icon: refresh-cw
+      title: Always up to date
+      lead: Worry-free maintenance.
+      points:
+        - "**Updates signed by Naturalia**, installed at night."
+        - "**Automatic rollback** to the previous version if anything goes wrong."
+        - "**Encrypted backup:** a new gateway is back in minutes."

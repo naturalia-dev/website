@@ -32,6 +32,7 @@ description: |-
   - Storico di 365 giorni
   - Valvole a 24 V AC, trasformatore di sicurezza EN 61558-2-6
   - Alimentazione della scheda 7–36 V DC o USB-C
+  - Fino a 8 accessi contemporanei da telefoni, tablet o PC
   - Interfaccia in 6 lingue: italiano, inglese, tedesco, francese, spagnolo, portoghese
 
   *Prodotto in sviluppo: caratteristiche e disponibilità sono provvisorie.*
@@ -52,7 +53,7 @@ features:
       - '**Modo Rapido:** una sola durata per tutte le zone, in sequenza.'
       - '**Modo per zona:** 3 programmi per zona, a giorni della settimana, pari, dispari o ogni N giorni.'
       - '**Mai troppe valvole insieme:** al massimo 3 zone aperte, per proteggere trasformatore e pressione.'
-      - '**Storico di un anno**, con il motivo di ogni irrigazione saltata.'
+      - '**Storico di un anno e registro eventi**, con il motivo di ogni irrigazione saltata.'
   - icon: cloud-off
     title: Senza cloud né abbonamenti
     lead: Programmi, dati e storico restano nella centralina, a casa tua.
@@ -61,6 +62,7 @@ features:
       - '**Funziona anche senza Internet**, e perfino senza il Wi-Fi di casa.'
       - '**Rete di riserva:** se il Wi-Fi principale cade, passa a una seconda rete.'
       - '**Backup cifrato** della configurazione: si riparte in pochi minuti.'
+      - "**Controllo di Internet:** sa distinguere il Wi-Fi che funziona da Internet che manca, e te lo dice."
   - icon: house-wifi
     title: Nata per Home Assistant
     lead: Compare da sola tra i dispositivi, con l'integrazione ufficiale ESPHome.
@@ -77,6 +79,7 @@ features:
       - '**Due ruoli:** installatore e utente, ognuno con i suoi permessi.'
       - '**Password robuste obbligatorie** e blocco automatico dopo 5 tentativi errati.'
       - '**Aggiornamenti firmati da Naturalia:** il firmware non firmato viene rifiutato.'
+      - '**Password dimenticata?** Si recupera sul posto con il tasto della scheda, senza perdere la configurazione.'
   - icon: refresh-cw
     title: Sempre aggiornata
     lead: Si aggiorna senza pensieri, e senza mai disturbare l'irrigazione.
@@ -98,6 +101,7 @@ features:
       - '**6 lingue**, tema chiaro e scuro.'
       - '**Cambi di rete a prova di errore:** se la nuova rete non va, torna alla precedente.'
       - '**Impianto standard:** valvole a 24 V AC e trasformatore di sicurezza.'
+      - '**Zona Wi-Fi scelta al primo avvio**, per rispettare le regole radio del tuo paese.'
   - icon: droplets
     title: Aperta e trasparente
     lead: Progettata e sviluppata da Naturalia, dall'elettronica al firmware.
@@ -128,6 +132,7 @@ en:
     - 365-day history
     - 24 V AC valves, EN 61558-2-6 safety transformer
     - Board powered at 7–36 V DC or over USB-C
+    - Up to 8 phones, tablets or PCs signed in at once
     - Interface in 6 languages: Italian, English, German, French, Spanish, Portuguese
 
     *Product in development: features and availability are provisional.*
@@ -148,7 +153,7 @@ en:
         - '**Quick mode:** one duration for all zones, in sequence.'
         - '**Per-zone mode:** 3 programs per zone, on weekdays, even or odd days, or every N days.'
         - '**Never too many valves at once:** at most 3 zones open, to protect transformer and water pressure.'
-        - '**One-year history**, with the reason for every skipped run.'
+        - '**One-year history and event log**, with the reason for every skipped run.'
     - icon: cloud-off
       title: No cloud, no subscription
       lead: Programs, data and history stay in the controller, in your home.
@@ -157,6 +162,7 @@ en:
         - '**Works without Internet**, and even without home Wi-Fi.'
         - '**Backup network:** if the main Wi-Fi drops, it switches to a second one.'
         - '**Encrypted configuration backup:** back up and running in minutes.'
+        - '**Internet check:** it tells working Wi-Fi from missing Internet, and lets you know.'
     - icon: house-wifi
       title: Built for Home Assistant
       lead: It shows up among your devices by itself, through the official ESPHome integration.
@@ -173,6 +179,7 @@ en:
         - '**Two roles:** installer and user, each with their own permissions.'
         - '**Strong passwords enforced**, with an automatic lockout after 5 wrong attempts.'
         - '**Updates signed by Naturalia:** unsigned firmware is rejected.'
+        - '**Forgot the password?** Recover it on site with the board button, without losing the configuration.'
     - icon: refresh-cw
       title: Always up to date
       lead: Worry-free updates that never get in the way of watering.
@@ -194,6 +201,7 @@ en:
         - '**6 languages**, light and dark theme.'
         - '**Error-proof network changes:** if the new network fails, it goes back to the previous one.'
         - '**Standard installation:** 24 V AC valves and a safety transformer.'
+        - "**Wi-Fi country chosen at first start**, to follow your country's radio rules."
     - icon: droplets
       title: Open and transparent
       lead: Designed and built by Naturalia, from the electronics to the firmware.

@@ -1,0 +1,118 @@
+title: Irry Weather
+status: coming_soon
+price:
+  mode: on_request
+order: 4
+cover: ./cover.webp
+gallery: []
+tagline: La stazione meteo locale che riceve la tua Ecowitt, calcola il fabbisogno d'acqua e lo porta in Home Assistant, senza cloud.
+highlights:
+  - Meteo locale
+  - Senza cloud
+  - Home Assistant
+  - Pagina pubblica
+description: |-
+  **Il meteo del tuo giardino, non quello della città vicina.** Irry Weather riceve direttamente i dati di una stazione Ecowitt nella tua rete e ti mostra temperatura, umidità, pioggia e vento, con grafici su 24 ore o 7 giorni e la rosa dei venti.
+
+  **Sa quanta acqua serve.** Ogni giorno calcola l'evapotraspirazione (FAO-56 o Hargreaves) e ti avvisa quando la pioggia o il vento superano le soglie che scegli.
+
+  **Tuo, non del cloud.** Si configura con una procedura guidata e si usa dal browser di telefono, tablet o PC: niente app, niente abbonamenti. Chi ha Home Assistant trova ogni dato già integrato.
+
+  **Una pagina meteo da mostrare.** Facoltativa e in sola lettura, per un display di casa o per condividere il meteo del tuo giardino.
+
+  ## Dati tecnici
+
+  - Ricezione diretta di una stazione Ecowitt in rete locale
+  - Evapotraspirazione giornaliera FAO-56 Penman-Monteith o Hargreaves
+  - Wi-Fi 2,4 GHz, con rete di riserva e punto di accesso proprio
+  - Integrazione Home Assistant con l'integrazione ufficiale ESPHome
+  - Aggiornamenti firmati da Naturalia, da Internet o da file
+  - Alimentazione 5–24 V DC, contenitore per guida DIN
+  - Interfaccia in 6 lingue: italiano, inglese, tedesco, francese, spagnolo, portoghese
+
+  *Prodotto in sviluppo: caratteristiche e disponibilità sono provvisorie.*
+features:
+  - icon: cloud-sun
+    title: Il meteo che conta
+    lead: I dati della tua stazione, letti in casa e mostrati chiari.
+    points:
+      - "**Temperatura, umidità, pioggia e vento** in tempo reale."
+      - "**Grafici su 24 ore o 7 giorni** e rosa dei venti."
+      - "**Avvisi di pioggia e vento** oltre le soglie che scegli."
+      - "**Ti dice se il sensore esterno tace**, invece di mostrare dati vecchi come buoni."
+  - icon: droplets
+    title: Quanta acqua serve davvero
+    lead: Il fabbisogno delle piante, calcolato ogni giorno.
+    points:
+      - "**Evapotraspirazione FAO-56**, il metodo di riferimento, oppure Hargreaves con meno sensori."
+      - "**Pronta per l'irrigazione:** il dato arriva in Home Assistant per le tue automazioni."
+  - icon: house-wifi
+    title: Nata per Home Assistant
+    lead: Compare da sola tra i dispositivi, con l'integrazione ufficiale ESPHome.
+    points:
+      - "**Tutto è esposto**, nessuna entità nascosta."
+      - "**Comunicazione cifrata** in rete locale."
+      - "**Funziona anche senza Home Assistant**, con la sua pagina web."
+  - icon: shield-check
+    title: Sicura e sempre aggiornata
+    lead: Sicurezza vera, aggiornamenti senza pensieri.
+    points:
+      - "**Connessione HTTPS**, due ruoli (installatore e utente) e password robuste."
+      - "**Aggiornamenti firmati da Naturalia:** il firmware non firmato viene rifiutato."
+      - "**Backup cifrato** della configurazione."
+en:
+  tagline: The local weather station that receives your Ecowitt, works out how much water your plants need and brings it into Home Assistant, with no cloud.
+  highlights:
+    - Local weather
+    - No cloud
+    - Home Assistant
+    - Public page
+  description: |-
+    **Your garden's weather, not the nearest town's.** Irry Weather receives the data of an Ecowitt station on your network directly and shows temperature, humidity, rain and wind, with 24-hour or 7-day charts and a wind rose.
+
+    **It knows how much water is needed.** Every day it works out evapotranspiration (FAO-56 or Hargreaves) and warns you when rain or wind go past the thresholds you choose.
+
+    **Yours, not the cloud's.** A guided setup gets it running, and any phone, tablet or PC browser runs it: no app, no subscription. If you use Home Assistant, every value is already integrated.
+
+    **A weather page worth showing.** Optional and read-only, for a home display or to share your garden's weather.
+
+    ## Specifications
+
+    - Direct reception of an Ecowitt station on the local network
+    - Daily evapotranspiration, FAO-56 Penman-Monteith or Hargreaves
+    - 2.4 GHz Wi-Fi, with a backup network and its own access point
+    - Home Assistant through the official ESPHome integration
+    - Updates signed by Naturalia, over the Internet or from a file
+    - Powered at 5–24 V DC, DIN-rail enclosure
+    - Interface in 6 languages: Italian, English, German, French, Spanish, Portuguese
+
+    *Product in development: features and availability are provisional.*
+  features:
+    - icon: cloud-sun
+      title: The weather that matters
+      lead: Your station's data, read at home and shown clearly.
+      points:
+        - "**Temperature, humidity, rain and wind** in real time."
+        - "**24-hour or 7-day charts** and a wind rose."
+        - "**Rain and wind alerts** past the thresholds you choose."
+        - "**It tells you when the outdoor sensor goes silent**, instead of passing old data off as good."
+    - icon: droplets
+      title: How much water is really needed
+      lead: Your plants' needs, worked out every day.
+      points:
+        - "**FAO-56 evapotranspiration**, the reference method, or Hargreaves with fewer sensors."
+        - "**Ready for irrigation:** the value reaches Home Assistant for your automations."
+    - icon: house-wifi
+      title: Built for Home Assistant
+      lead: It shows up among your devices by itself, through the official ESPHome integration.
+      points:
+        - "**Everything is exposed**, no hidden entities."
+        - "**Encrypted communication** on your local network."
+        - "**Works without Home Assistant too**, with its own web page."
+    - icon: shield-check
+      title: Secure and always up to date
+      lead: Real security, worry-free updates.
+      points:
+        - "**HTTPS connection**, two roles (installer and user) and strong passwords."
+        - "**Updates signed by Naturalia:** unsigned firmware is rejected."
+        - "**Encrypted configuration backup.**"
