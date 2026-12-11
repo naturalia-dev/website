@@ -6,7 +6,7 @@ status: coming_soon
 price:
   mode: on_request
 order: 3
-cover: ./cover.webp
+cover: ./frontale-con-logo.webp
 gallery: []
 video: ''
 tagline: Sensore Wi-Fi della quantità di pioggia.
